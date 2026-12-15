@@ -336,16 +336,19 @@ working_style:
 
 ---
 
-## 🏆 Achievements
+
+## 🏆 Competitions & Activities
 
 <div align="center">
 
-| Recognition     | Details                                   |
-| --------------- | ----------------------------------------- |
-| 🥇**Grand Prize** | 명지대학교 AI 캡스톤디자인 포트폴리오 경진대회 · **2025**     |
-| 🥉**Third Prize** | 한국디지털콘텐츠학회 하계종합학술대회 대학생 논문경진대회 · **2026** |
+| Category | Event & Result | Year |
+| :---: | :--- | :---: |
+| **Award** | 명지대학교 AI 캡스톤디자인 포트폴리오 경진대회 · 🥇 **Grand Prize** | **2025** |
+| **Award** | 한국디지털콘텐츠학회 하계종합학술대회 대학생 논문경진대회 · 🥉 **Third Prize** | **2026** |
+| **Activity** | 2026 관광데이터 활용 공모전 (웹·앱 구현 부문) · **출품** | **2026** |
 
 </div>
+
 
 ---
 
